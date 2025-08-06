@@ -1,0 +1,18 @@
+{
+    "name": "lg-utils/print_r_tree",
+    "description": "Dump variable as tree, with open-close areas",
+    "keywords": ["debug","debugger","dump","log","logging","print_r","print_r_tree","var_dump"],
+    "require": {
+        "php": ">=4.0.5"
+    },
+    "autoload": {
+        "files" : ["src/utils/print_r_tree.php"]
+    },
+    "authors": [
+        {
+            "name": "Lucas GIRARD",
+            "email": "contact@lucas-girard.fr"
+        }
+    ],
+    "license": "CECILL-2.1"
+}
